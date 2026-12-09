@@ -2,8 +2,8 @@
 
 ### Flutter Developer | Mobile Application Developer
 
- Sohag, Egypt 🇪🇬
- B.Sc. in Computer & Information Technology (EELU, 2026)
+ Sohag, Egypt 🇪🇬 |
+ B.Sc. in Computer & Information Technology (EELU, 2026) |
  **Open to work**: Flutter Developer roles (on-site or remote)
 
 ---
